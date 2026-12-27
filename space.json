@@ -1,0 +1,8 @@
+{
+  "description": "FROSTLINE men's winter fashion shop: hoodies, jackets, sweatshirts and sweaters with cash-on-delivery ordering, order tracking, policies and an owner admin panel.",
+  "entry": "client/dist/index.html",
+  "name": "FROSTLINE — Men's Winter Fashion",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "f-commerce-shop-demo"
+}
